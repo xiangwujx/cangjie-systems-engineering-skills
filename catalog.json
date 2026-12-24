@@ -142,5 +142,18 @@
    "cangjie-s011-resistance-dual-nature",
    "cangjie-s011-antidote-not-credential"
   ]
+ },
+ "s012": {
+  "book": "福瑞斯特《世界动力学》",
+  "skills": [
+   "cangjie-s012-overshoot-three-asks",
+   "cangjie-s012-five-sector-coupling",
+   "cangjie-s012-tech-buys-time-not-direction",
+   "cangjie-s012-steady-state-four-conditions",
+   "cangjie-s012-distribution-condition",
+   "cangjie-s012-leading-indicator-buffer",
+   "cangjie-s012-no-crash-year-prophecy",
+   "cangjie-s012-aggregation-loss"
+  ]
  }
 }
