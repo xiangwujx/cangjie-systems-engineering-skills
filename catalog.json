@@ -24,5 +24,18 @@
    "cangjie-s002-disturbance-sensitivity-tiers",
    "cangjie-s002-uncertainty-report-duty"
   ]
+ },
+ "s003": {
+  "book": "切克兰德《系统论的思想与实践》",
+  "skills": [
+   "cangjie-s003-situation-before-problem",
+   "cangjie-s003-hard-soft-locate",
+   "cangjie-s003-root-definition-as-if",
+   "cangjie-s003-catwoe-six-lens",
+   "cangjie-s003-minimal-required-activities",
+   "cangjie-s003-compare-to-debate",
+   "cangjie-s003-two-gates-filter",
+   "cangjie-s003-power-blind-spot"
+  ]
  }
 }
