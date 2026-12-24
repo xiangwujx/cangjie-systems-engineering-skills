@@ -273,5 +273,18 @@
    "cangjie-s021-diversity-beats-average",
    "cangjie-s021-model-collector-trap"
   ]
+ },
+ "s022": {
+  "book": "比尔《控制论与管理》",
+  "skills": [
+   "cangjie-s022-requisite-variety-mismatch",
+   "cangjie-s022-vsm-recursive-layers",
+   "cangjie-s022-posiwid",
+   "cangjie-s022-exception-only-reporting",
+   "cangjie-s022-band-not-point-stability",
+   "cangjie-s022-designer-not-manipulator",
+   "cangjie-s022-automation-role-shift",
+   "cangjie-s022-brain-analogy-is-heuristic"
+  ]
  }
 }
