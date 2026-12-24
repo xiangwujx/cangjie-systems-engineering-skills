@@ -312,5 +312,18 @@
    "cangjie-s024-prediction-boundary",
    "cangjie-s024-small-sample-honesty"
   ]
+ },
+ "s025": {
+  "book": "普利高津《从存在到演化》",
+  "skills": [
+   "cangjie-s025-dissipation-source-of-order",
+   "cangjie-s025-entropy-production-vs-flow",
+   "cangjie-s025-far-from-equilibrium",
+   "cangjie-s025-fluctuation-nucleates",
+   "cangjie-s025-bifurcation-window",
+   "cangjie-s025-time-arrow",
+   "cangjie-s025-equilibrium-is-death",
+   "cangjie-s025-order-not-designed-but-selected"
+  ]
  }
 }
