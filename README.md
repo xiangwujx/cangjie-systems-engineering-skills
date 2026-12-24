@@ -22,4 +22,5 @@
 | s010 | 福瑞斯特《城市动力学》 | s010-stock-flow-ledger, s010-loop-diagnose-three, s010-policy-resistance-preview, s010-policy-experiment-first, s010-stage-matched-policy, s010-long-run-equilibrium, s010-structure-over-injection, s010-model-for-understanding |
 | s011 | 福瑞斯特《工业动力学》 | s011-bullwhip-self-check, s011-delay-phase-warning, s011-ten-input-simplify, s011-structure-before-parameter, s011-portability-discount, s011-pattern-before-structure, s011-resistance-dual-nature, s011-antidote-not-credential |
 | s012 | 福瑞斯特《世界动力学》 | s012-overshoot-three-asks, s012-five-sector-coupling, s012-tech-buys-time-not-direction, s012-steady-state-four-conditions, s012-distribution-condition, s012-leading-indicator-buffer, s012-no-crash-year-prophecy, s012-aggregation-loss |
+| s013 | 福瑞斯特《系统动力学》 | s013-reference-mode-first, s013-level-slow-rate-fast, s013-decision-function-rule, s013-local-rationality-amplify, s013-intuition-reliability-test, s013-graph-vs-flow, s013-delay-shape-matters, s013-modeling-as-learning-loop |
 |---|---|---|

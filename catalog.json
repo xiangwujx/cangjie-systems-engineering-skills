@@ -155,5 +155,18 @@
    "cangjie-s012-no-crash-year-prophecy",
    "cangjie-s012-aggregation-loss"
   ]
+ },
+ "s013": {
+  "book": "福瑞斯特《系统动力学》",
+  "skills": [
+   "cangjie-s013-reference-mode-first",
+   "cangjie-s013-level-slow-rate-fast",
+   "cangjie-s013-decision-function-rule",
+   "cangjie-s013-local-rationality-amplify",
+   "cangjie-s013-intuition-reliability-test",
+   "cangjie-s013-graph-vs-flow",
+   "cangjie-s013-delay-shape-matters",
+   "cangjie-s013-modeling-as-learning-loop"
+  ]
  }
 }
