@@ -13,4 +13,5 @@
 | s001 | 巴拉巴西《链接》 | s001-degree-distribution-first, s001-random-graph-as-null, s001-growth-plus-preferential, s001-hub-double-edge, s001-spread-threshold-zero, s001-fit-check-compare, s001-cross-domain-same-form, s001-form-not-value |
 | s002 | 洛伦兹《混沌的本质》 | s002-deterministic-not-predictable, s002-horizon-estimate, s002-precision-return-log, s002-state-vs-statistics, s002-butterfly-not-cause, s002-attractor-as-region, s002-disturbance-sensitivity-tiers, s002-uncertainty-report-duty |
 | s003 | 切克兰德《系统论的思想与实践》 | s003-situation-before-problem, s003-hard-soft-locate, s003-root-definition-as-if, s003-catwoe-six-lens, s003-minimal-required-activities, s003-compare-to-debate, s003-two-gates-filter, s003-power-blind-spot |
+| s004 | 阿瑟《技术的本质》 | s004-combination-not-invention, s004-recursive-dissection, s004-phenomenon-basis, s004-domain-grammar, s004-redomaining-alarm, s004-patch-vs-principle, s004-selection-blackbox, s004-tech-power-embedded |
 |---|---|---|

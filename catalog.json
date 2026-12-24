@@ -37,5 +37,18 @@
    "cangjie-s003-two-gates-filter",
    "cangjie-s003-power-blind-spot"
   ]
+ },
+ "s004": {
+  "book": "阿瑟《技术的本质》",
+  "skills": [
+   "cangjie-s004-combination-not-invention",
+   "cangjie-s004-recursive-dissection",
+   "cangjie-s004-phenomenon-basis",
+   "cangjie-s004-domain-grammar",
+   "cangjie-s004-redomaining-alarm",
+   "cangjie-s004-patch-vs-principle",
+   "cangjie-s004-selection-blackbox",
+   "cangjie-s004-tech-power-embedded"
+  ]
  }
 }
