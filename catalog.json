@@ -429,5 +429,18 @@
    "cangjie-s033-equilibrium-loss-tells-motion",
    "cangjie-s033-units-and-signs-discipline"
   ]
+ },
+ "s034": {
+  "book": "阿什比《机械设计中的材料选择》",
+  "skills": [
+   "cangjie-s034-objective-constraint-two-columns",
+   "cangjie-s034-material-index-derive",
+   "cangjie-s034-property-chart-map",
+   "cangjie-s034-tradeoff-line-slope",
+   "cangjie-s034-multi-constraint-intersection",
+   "cangjie-s034-shape-factor-matters",
+   "cangjie-s034-hybrid-zone",
+   "cangjie-s034-eco-audit"
+  ]
  }
 }
