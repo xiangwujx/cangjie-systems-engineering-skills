@@ -103,5 +103,18 @@
    "cangjie-s008-nontrivial-machine",
    "cangjie-s008-meaning-co-constructed"
   ]
+ },
+ "s009": {
+  "book": "西蒙《人工科学》",
+  "skills": [
+   "cangjie-s009-artificial-four-criteria",
+   "cangjie-s009-interface-not-internals",
+   "cangjie-s009-behavior-from-environment",
+   "cangjie-s009-satisfice-aspiration",
+   "cangjie-s009-search-means-ends",
+   "cangjie-s009-hierarchy-near-decomposable",
+   "cangjie-s009-symbol-system-limit",
+   "cangjie-s009-design-as-independent-body"
+  ]
  }
 }
