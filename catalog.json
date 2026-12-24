@@ -11,5 +11,18 @@
    "cangjie-s001-cross-domain-same-form",
    "cangjie-s001-form-not-value"
   ]
+ },
+ "s002": {
+  "book": "洛伦兹《混沌的本质》",
+  "skills": [
+   "cangjie-s002-deterministic-not-predictable",
+   "cangjie-s002-horizon-estimate",
+   "cangjie-s002-precision-return-log",
+   "cangjie-s002-state-vs-statistics",
+   "cangjie-s002-butterfly-not-cause",
+   "cangjie-s002-attractor-as-region",
+   "cangjie-s002-disturbance-sensitivity-tiers",
+   "cangjie-s002-uncertainty-report-duty"
+  ]
  }
 }

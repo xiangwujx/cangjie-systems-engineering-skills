@@ -11,4 +11,5 @@
 
 | 编号 | 书名 | skills |
 | s001 | 巴拉巴西《链接》 | s001-degree-distribution-first, s001-random-graph-as-null, s001-growth-plus-preferential, s001-hub-double-edge, s001-spread-threshold-zero, s001-fit-check-compare, s001-cross-domain-same-form, s001-form-not-value |
+| s002 | 洛伦兹《混沌的本质》 | s002-deterministic-not-predictable, s002-horizon-estimate, s002-precision-return-log, s002-state-vs-statistics, s002-butterfly-not-cause, s002-attractor-as-region, s002-disturbance-sensitivity-tiers, s002-uncertainty-report-duty |
 |---|---|---|
