@@ -351,5 +351,18 @@
    "cangjie-s027-flow-multiplier",
    "cangjie-s027-hidden-order-findable"
   ]
+ },
+ "s028": {
+  "book": "霍兰德《涌现：从混沌到有序》",
+  "skills": [
+   "cangjie-s028-cgp-mechanism",
+   "cangjie-s028-emergence-not-aggregation",
+   "cangjie-s028-edge-of-chaos",
+   "cangjie-s028-level-shift-explain",
+   "cangjie-s028-rules-not-outcomes",
+   "cangjie-s028-build-then-observe",
+   "cangjie-s028-hierarchy-of-mechanisms",
+   "cangjie-s028-model-as-tool-not-truth"
+  ]
  }
 }
