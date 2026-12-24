@@ -546,5 +546,18 @@
    "cangjie-s042-size-effect-strength",
    "cangjie-s042-design-with-flaws"
   ]
+ },
+ "s043": {
+  "book": "麦格雷戈、怀特《钢筋混凝土：力学与设计》",
+  "skills": [
+   "cangjie-s043-two-materials-split-duty",
+   "cangjie-s043-bond-decides",
+   "cangjie-s043-crack-is-normal",
+   "cangjie-s043-ductile-failure-mode",
+   "cangjie-s043-limit-states-two",
+   "cangjie-s043-cover-and-durability",
+   "cangjie-s043-detailing-decides",
+   "cangjie-s043-construction-tolerance"
+  ]
  }
 }

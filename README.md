@@ -52,4 +52,5 @@
 | s040 | 希格利、米什克《机械工程设计》 | s040-enumerate-failure-modes, s040-stress-concentration, s040-fatigue-decides-life, s040-mean-and-alternating, s040-safety-factor-layers, s040-design-is-a-loop, s040-tolerance-and-fit, s040-use-standard-parts |
 | s041 | 戈登《结构：为什么东西不会倒塌》 | s041-load-path-continuity, s041-tension-compression-asymmetry, s041-buckling-is-geometry, s041-triangulation-stability, s041-prestress-controls-tension, s041-scale-limits, s041-crack-stops-at-interface, s041-safety-by-toughness |
 | s042 | 戈登《强材料的新科学》 | s042-strength-is-defect-limited, s042-flaw-size-sets-strength, s042-toughness-not-stiffness, s042-fibre-composite-principle, s042-soft-layer-arrests-crack, s042-natural-optimizes-not-perfect, s042-size-effect-strength, s042-design-with-flaws |
+| s043 | 麦格雷戈、怀特《钢筋混凝土：力学与设计》 | s043-two-materials-split-duty, s043-bond-decides, s043-crack-is-normal, s043-ductile-failure-mode, s043-limit-states-two, s043-cover-and-durability, s043-detailing-decides, s043-construction-tolerance |
 |---|---|---|
