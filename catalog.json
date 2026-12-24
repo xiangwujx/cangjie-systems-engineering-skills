@@ -64,5 +64,18 @@
    "cangjie-s005-jootsing-stepping-stone",
    "cangjie-s005-meaning-as-trigger"
   ]
+ },
+ "s006": {
+  "book": "梅多斯《系统之美》",
+  "skills": [
+   "cangjie-s006-event-to-pattern",
+   "cangjie-s006-stock-flow-map",
+   "cangjie-s006-loop-and-delay",
+   "cangjie-s006-bounded-rationality-structure",
+   "cangjie-s006-leverage-ladder",
+   "cangjie-s006-archetype-match",
+   "cangjie-s006-resilience-not-efficiency",
+   "cangjie-s006-paradigm-deepest-lever"
+  ]
  }
 }
