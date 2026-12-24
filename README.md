@@ -41,4 +41,5 @@
 | s029 | 麦克斯韦《论调节器》 | s029-from-skilled-hand-to-governor, s029-small-perturbation-analysis, s029-gain-delay-oscillation, s029-static-drop-tradeoff, s029-machine-governs-itself, s029-theory-follows-practice, s029-translator-between-communities, s029-governor-analogy-limit |
 | s030 | 塞德拉、史密斯《微电子电路》 | s030-region-decides-model, s030-bias-then-signal, s030-ideal-then-error, s030-negative-feedback-trades, s030-cascade-loading, s030-design-is-inverse, s030-worst-case-design, s030-measure-before-trust |
 | s031 | 布洛克利《工程学：非常简短的介绍》 | s031-design-under-constraint, s031-failure-as-teacher, s031-safety-factor-meaning, s031-code-is-experience, s031-tradeoff-triangle, s031-scale-changes-mechanism, s031-design-for-maintenance, s031-public-safety-first |
+| s032 | 怀特《流体力学》 | s032-control-volume-bookkeeping, s032-reynolds-number-regime, s032-continuity-before-dynamics, s032-loss-is-in-the-details, s032-boundary-layer-separation, s032-dimensional-analysis-first, s032-model-similarity-check, s032-measure-the-flow-not-the-guess |
 |---|---|---|

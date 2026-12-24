@@ -403,5 +403,18 @@
    "cangjie-s031-design-for-maintenance",
    "cangjie-s031-public-safety-first"
   ]
+ },
+ "s032": {
+  "book": "怀特《流体力学》",
+  "skills": [
+   "cangjie-s032-control-volume-bookkeeping",
+   "cangjie-s032-reynolds-number-regime",
+   "cangjie-s032-continuity-before-dynamics",
+   "cangjie-s032-loss-is-in-the-details",
+   "cangjie-s032-boundary-layer-separation",
+   "cangjie-s032-dimensional-analysis-first",
+   "cangjie-s032-model-similarity-check",
+   "cangjie-s032-measure-the-flow-not-the-guess"
+  ]
  }
 }
