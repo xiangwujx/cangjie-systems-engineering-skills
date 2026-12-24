@@ -418,120 +418,133 @@
   ]
  },
  "s033": {
-  "book": "希伯勒《工程力学：静力学》",
+  "book": "佩特罗斯基《工程师是人：工程设计中的失败与成功》",
   "skills": [
-   "cangjie-s033-free-body-first",
-   "cangjie-s033-equilibrium-two-conditions",
-   "cangjie-s033-support-decides-reaction",
-   "cangjie-s033-truss-node-or-section",
-   "cangjie-s033-friction-has-a-ceiling",
-   "cangjie-s033-distributed-to-resultant",
-   "cangjie-s033-equilibrium-loss-tells-motion",
-   "cangjie-s033-units-and-signs-discipline"
+   "cangjie-s033-success-hides-failure-teaches",
+   "cangjie-s033-design-is-judging",
+   "cangjie-s033-error-is-normal",
+   "cangjie-s033-anticipate-not-predict",
+   "cangjie-s033-redundancy-and-check",
+   "cangjie-s033-read-failure-reports",
+   "cangjie-s033-constraint-breeds-invention",
+   "cangjie-s033-no-failure-is-not-proof"
   ]
  },
  "s034": {
-  "book": "阿什比《机械设计中的材料选择》",
+  "book": "希伯勒《工程力学：静力学》",
   "skills": [
-   "cangjie-s034-objective-constraint-two-columns",
-   "cangjie-s034-material-index-derive",
-   "cangjie-s034-property-chart-map",
-   "cangjie-s034-tradeoff-line-slope",
-   "cangjie-s034-multi-constraint-intersection",
-   "cangjie-s034-shape-factor-matters",
-   "cangjie-s034-hybrid-zone",
-   "cangjie-s034-eco-audit"
+   "cangjie-s034-free-body-first",
+   "cangjie-s034-equilibrium-two-conditions",
+   "cangjie-s034-support-decides-reaction",
+   "cangjie-s034-truss-node-or-section",
+   "cangjie-s034-friction-has-a-ceiling",
+   "cangjie-s034-distributed-to-resultant",
+   "cangjie-s034-equilibrium-loss-tells-motion",
+   "cangjie-s034-units-and-signs-discipline"
   ]
  },
  "s035": {
-  "book": "海特、肯默利、德宾《工程电路分析》",
+  "book": "阿什比《机械设计中的材料选择》",
   "skills": [
-   "cangjie-s035-choose-node-or-loop",
-   "cangjie-s035-superposition-only-linear",
-   "cangjie-s035-thevenin-port-equivalence",
-   "cangjie-s035-source-transform",
-   "cangjie-s035-opamp-two-rules-conditions",
-   "cangjie-s035-transient-time-constant",
-   "cangjie-s035-ac-magnitude-and-phase",
-   "cangjie-s035-check-with-conservation"
+   "cangjie-s035-objective-constraint-two-columns",
+   "cangjie-s035-material-index-derive",
+   "cangjie-s035-property-chart-map",
+   "cangjie-s035-tradeoff-line-slope",
+   "cangjie-s035-multi-constraint-intersection",
+   "cangjie-s035-shape-factor-matters",
+   "cangjie-s035-hybrid-zone",
+   "cangjie-s035-eco-audit"
   ]
  },
  "s036": {
-  "book": "卡利斯特、雷斯威奇《材料科学与工程导论》",
+  "book": "海特、肯默利、德宾《工程电路分析》",
   "skills": [
-   "cangjie-s036-structure-property-chain",
-   "cangjie-s036-defect-drives-property",
-   "cangjie-s036-phase-map-is-a-roadmap",
-   "cangjie-s036-processing-is-a-variable",
-   "cangjie-s036-diffusion-needs-time-temp",
-   "cangjie-s036-rule-of-mixtures",
-   "cangjie-s036-corrosion-needs-a-circuit",
-   "cangjie-s036-test-the-batch-not-the-spec"
+   "cangjie-s036-choose-node-or-loop",
+   "cangjie-s036-superposition-only-linear",
+   "cangjie-s036-thevenin-port-equivalence",
+   "cangjie-s036-source-transform",
+   "cangjie-s036-opamp-two-rules-conditions",
+   "cangjie-s036-transient-time-constant",
+   "cangjie-s036-ac-magnitude-and-phase",
+   "cangjie-s036-check-with-conservation"
   ]
  },
  "s037": {
-  "book": "切尼尔、博尔斯《热力学：工程方法》",
+  "book": "卡利斯特、雷斯威奇《材料科学与工程导论》",
   "skills": [
-   "cangjie-s037-boundary-first",
-   "cangjie-s037-first-law-bookkeeping",
-   "cangjie-s037-second-law-direction",
-   "cangjie-s037-carnot-ceiling",
-   "cangjie-s037-irreversibility-sources",
-   "cangjie-s037-state-not-path",
-   "cangjie-s037-tables-beat-formulas",
-   "cangjie-s037-exergy-not-energy"
+   "cangjie-s037-structure-property-chain",
+   "cangjie-s037-defect-drives-property",
+   "cangjie-s037-phase-map-is-a-roadmap",
+   "cangjie-s037-processing-is-a-variable",
+   "cangjie-s037-diffusion-needs-time-temp",
+   "cangjie-s037-rule-of-mixtures",
+   "cangjie-s037-corrosion-needs-a-circuit",
+   "cangjie-s037-test-the-batch-not-the-spec"
   ]
  },
  "s038": {
-  "book": "格兰杰、史蒂文森《电力系统分析》",
+  "book": "切尼尔、博尔斯《热力学：工程方法》",
   "skills": [
-   "cangjie-s038-one-line-abstraction",
-   "cangjie-s038-per-unit-normalize",
-   "cangjie-s038-load-flow-iteration",
-   "cangjie-s038-n-minus-one",
-   "cangjie-s038-fault-current-worst",
-   "cangjie-s038-stability-two-questions",
-   "cangjie-s038-protection-selectivity",
-   "cangjie-s038-frequency-balance"
+   "cangjie-s038-boundary-first",
+   "cangjie-s038-first-law-bookkeeping",
+   "cangjie-s038-second-law-direction",
+   "cangjie-s038-carnot-ceiling",
+   "cangjie-s038-irreversibility-sources",
+   "cangjie-s038-state-not-path",
+   "cangjie-s038-tables-beat-formulas",
+   "cangjie-s038-exergy-not-energy"
   ]
  },
  "s039": {
-  "book": "希格利、米什克《机械工程设计》",
+  "book": "格兰杰、史蒂文森《电力系统分析》",
   "skills": [
-   "cangjie-s039-enumerate-failure-modes",
-   "cangjie-s039-stress-concentration",
-   "cangjie-s039-fatigue-decides-life",
-   "cangjie-s039-mean-and-alternating",
-   "cangjie-s039-safety-factor-layers",
-   "cangjie-s039-design-is-a-loop",
-   "cangjie-s039-tolerance-and-fit",
-   "cangjie-s039-use-standard-parts"
+   "cangjie-s039-one-line-abstraction",
+   "cangjie-s039-per-unit-normalize",
+   "cangjie-s039-load-flow-iteration",
+   "cangjie-s039-n-minus-one",
+   "cangjie-s039-fault-current-worst",
+   "cangjie-s039-stability-two-questions",
+   "cangjie-s039-protection-selectivity",
+   "cangjie-s039-frequency-balance"
   ]
  },
  "s040": {
-  "book": "戈登《结构：为什么东西不会倒塌》",
+  "book": "希格利、米什克《机械工程设计》",
   "skills": [
-   "cangjie-s040-load-path-continuity",
-   "cangjie-s040-tension-compression-asymmetry",
-   "cangjie-s040-buckling-is-geometry",
-   "cangjie-s040-triangulation-stability",
-   "cangjie-s040-prestress-controls-tension",
-   "cangjie-s040-scale-limits",
-   "cangjie-s040-crack-stops-at-interface",
-   "cangjie-s040-safety-by-toughness"
+   "cangjie-s040-enumerate-failure-modes",
+   "cangjie-s040-stress-concentration",
+   "cangjie-s040-fatigue-decides-life",
+   "cangjie-s040-mean-and-alternating",
+   "cangjie-s040-safety-factor-layers",
+   "cangjie-s040-design-is-a-loop",
+   "cangjie-s040-tolerance-and-fit",
+   "cangjie-s040-use-standard-parts"
   ]
  },
  "s041": {
+  "book": "戈登《结构：为什么东西不会倒塌》",
+  "skills": [
+   "cangjie-s041-load-path-continuity",
+   "cangjie-s041-tension-compression-asymmetry",
+   "cangjie-s041-buckling-is-geometry",
+   "cangjie-s041-triangulation-stability",
+   "cangjie-s041-prestress-controls-tension",
+   "cangjie-s041-scale-limits",
+   "cangjie-s041-crack-stops-at-interface",
+   "cangjie-s041-safety-by-toughness"
+  ]
+ },
+ "s042": {
   "book": "戈登《强材料的新科学》",
   "skills": [
-   "cangjie-s041-strength-is-defect-limited",
-   "cangjie-s041-flaw-size-sets-strength",
-   "cangjie-s041-toughness-not-stiffness",
-   "cangjie-s041-fibre-composite-principle",
-   "cangjie-s041-soft-layer-arrests-crack",
-   "cangjie-s041-natural-optimizes-not-perfect",
-   "cangjie-s041-size-effect-strength",
-   "cangjie-s041-design-with-flaws"
+   "cangjie-s042-strength-is-defect-limited",
+   "cangjie-s042-flaw-size-sets-strength",
+   "cangjie-s042-toughness-not-stiffness",
+   "cangjie-s042-fibre-composite-principle",
+   "cangjie-s042-soft-layer-arrests-crack",
+   "cangjie-s042-natural-optimizes-not-perfect",
+   "cangjie-s042-size-effect-strength",
+   "cangjie-s042-design-with-flaws"
   ]
  }
 }
