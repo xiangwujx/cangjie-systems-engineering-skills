@@ -49,4 +49,5 @@
 | s037 | 切尼尔、博尔斯《热力学：工程方法》 | s037-boundary-first, s037-first-law-bookkeeping, s037-second-law-direction, s037-carnot-ceiling, s037-irreversibility-sources, s037-state-not-path, s037-tables-beat-formulas, s037-exergy-not-energy |
 | s038 | 格兰杰、史蒂文森《电力系统分析》 | s038-one-line-abstraction, s038-per-unit-normalize, s038-load-flow-iteration, s038-n-minus-one, s038-fault-current-worst, s038-stability-two-questions, s038-protection-selectivity, s038-frequency-balance |
 | s039 | 希格利、米什克《机械工程设计》 | s039-enumerate-failure-modes, s039-stress-concentration, s039-fatigue-decides-life, s039-mean-and-alternating, s039-safety-factor-layers, s039-design-is-a-loop, s039-tolerance-and-fit, s039-use-standard-parts |
+| s040 | 戈登《结构：为什么东西不会倒塌》 | s040-load-path-continuity, s040-tension-compression-asymmetry, s040-buckling-is-geometry, s040-triangulation-stability, s040-prestress-controls-tension, s040-scale-limits, s040-crack-stops-at-interface, s040-safety-by-toughness |
 |---|---|---|

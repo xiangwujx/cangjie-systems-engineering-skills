@@ -507,5 +507,18 @@
    "cangjie-s039-tolerance-and-fit",
    "cangjie-s039-use-standard-parts"
   ]
+ },
+ "s040": {
+  "book": "戈登《结构：为什么东西不会倒塌》",
+  "skills": [
+   "cangjie-s040-load-path-continuity",
+   "cangjie-s040-tension-compression-asymmetry",
+   "cangjie-s040-buckling-is-geometry",
+   "cangjie-s040-triangulation-stability",
+   "cangjie-s040-prestress-controls-tension",
+   "cangjie-s040-scale-limits",
+   "cangjie-s040-crack-stops-at-interface",
+   "cangjie-s040-safety-by-toughness"
+  ]
  }
 }
