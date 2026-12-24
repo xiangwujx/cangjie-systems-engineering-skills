@@ -416,5 +416,18 @@
    "cangjie-s032-model-similarity-check",
    "cangjie-s032-measure-the-flow-not-the-guess"
   ]
+ },
+ "s033": {
+  "book": "希伯勒《工程力学：静力学》",
+  "skills": [
+   "cangjie-s033-free-body-first",
+   "cangjie-s033-equilibrium-two-conditions",
+   "cangjie-s033-support-decides-reaction",
+   "cangjie-s033-truss-node-or-section",
+   "cangjie-s033-friction-has-a-ceiling",
+   "cangjie-s033-distributed-to-resultant",
+   "cangjie-s033-equilibrium-loss-tells-motion",
+   "cangjie-s033-units-and-signs-discipline"
+  ]
  }
 }
