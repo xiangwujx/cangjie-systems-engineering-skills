@@ -246,5 +246,18 @@
    "cangjie-s019-coupled-fitness-landscape",
    "cangjie-s019-simplicity-to-criticality"
   ]
+ },
+ "s020": {
+  "book": "钱学森《工程控制论》",
+  "skills": [
+   "cangjie-s020-three-layer-locate",
+   "cangjie-s020-isomorphic-transfer-check",
+   "cangjie-s020-frequency-margin-first",
+   "cangjie-s020-delay-shrinks-stability",
+   "cangjie-s020-sample-rate-must-match",
+   "cangjie-s020-bang-bang-fastest",
+   "cangjie-s020-reliability-by-structure",
+   "cangjie-s020-approximation-with-conditions"
+  ]
  }
 }
