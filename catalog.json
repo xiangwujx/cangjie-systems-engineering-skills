@@ -468,5 +468,18 @@
    "cangjie-s036-corrosion-needs-a-circuit",
    "cangjie-s036-test-the-batch-not-the-spec"
   ]
+ },
+ "s037": {
+  "book": "切尼尔、博尔斯《热力学：工程方法》",
+  "skills": [
+   "cangjie-s037-boundary-first",
+   "cangjie-s037-first-law-bookkeeping",
+   "cangjie-s037-second-law-direction",
+   "cangjie-s037-carnot-ceiling",
+   "cangjie-s037-irreversibility-sources",
+   "cangjie-s037-state-not-path",
+   "cangjie-s037-tables-beat-formulas",
+   "cangjie-s037-exergy-not-energy"
+  ]
  }
 }

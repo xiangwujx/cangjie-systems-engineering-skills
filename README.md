@@ -46,4 +46,5 @@
 | s034 | 阿什比《机械设计中的材料选择》 | s034-objective-constraint-two-columns, s034-material-index-derive, s034-property-chart-map, s034-tradeoff-line-slope, s034-multi-constraint-intersection, s034-shape-factor-matters, s034-hybrid-zone, s034-eco-audit |
 | s035 | 海特、肯默利、德宾《工程电路分析》 | s035-choose-node-or-loop, s035-superposition-only-linear, s035-thevenin-port-equivalence, s035-source-transform, s035-opamp-two-rules-conditions, s035-transient-time-constant, s035-ac-magnitude-and-phase, s035-check-with-conservation |
 | s036 | 卡利斯特、雷斯威奇《材料科学与工程导论》 | s036-structure-property-chain, s036-defect-drives-property, s036-phase-map-is-a-roadmap, s036-processing-is-a-variable, s036-diffusion-needs-time-temp, s036-rule-of-mixtures, s036-corrosion-needs-a-circuit, s036-test-the-batch-not-the-spec |
+| s037 | 切尼尔、博尔斯《热力学：工程方法》 | s037-boundary-first, s037-first-law-bookkeeping, s037-second-law-direction, s037-carnot-ceiling, s037-irreversibility-sources, s037-state-not-path, s037-tables-beat-formulas, s037-exergy-not-energy |
 |---|---|---|
