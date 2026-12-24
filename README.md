@@ -44,4 +44,5 @@
 | s032 | 怀特《流体力学》 | s032-control-volume-bookkeeping, s032-reynolds-number-regime, s032-continuity-before-dynamics, s032-loss-is-in-the-details, s032-boundary-layer-separation, s032-dimensional-analysis-first, s032-model-similarity-check, s032-measure-the-flow-not-the-guess |
 | s033 | 希伯勒《工程力学：静力学》 | s033-free-body-first, s033-equilibrium-two-conditions, s033-support-decides-reaction, s033-truss-node-or-section, s033-friction-has-a-ceiling, s033-distributed-to-resultant, s033-equilibrium-loss-tells-motion, s033-units-and-signs-discipline |
 | s034 | 阿什比《机械设计中的材料选择》 | s034-objective-constraint-two-columns, s034-material-index-derive, s034-property-chart-map, s034-tradeoff-line-slope, s034-multi-constraint-intersection, s034-shape-factor-matters, s034-hybrid-zone, s034-eco-audit |
+| s035 | 海特、肯默利、德宾《工程电路分析》 | s035-choose-node-or-loop, s035-superposition-only-linear, s035-thevenin-port-equivalence, s035-source-transform, s035-opamp-two-rules-conditions, s035-transient-time-constant, s035-ac-magnitude-and-phase, s035-check-with-conservation |
 |---|---|---|

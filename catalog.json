@@ -442,5 +442,18 @@
    "cangjie-s034-hybrid-zone",
    "cangjie-s034-eco-audit"
   ]
+ },
+ "s035": {
+  "book": "海特、肯默利、德宾《工程电路分析》",
+  "skills": [
+   "cangjie-s035-choose-node-or-loop",
+   "cangjie-s035-superposition-only-linear",
+   "cangjie-s035-thevenin-port-equivalence",
+   "cangjie-s035-source-transform",
+   "cangjie-s035-opamp-two-rules-conditions",
+   "cangjie-s035-transient-time-constant",
+   "cangjie-s035-ac-magnitude-and-phase",
+   "cangjie-s035-check-with-conservation"
+  ]
  }
 }
