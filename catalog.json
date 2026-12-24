@@ -90,5 +90,18 @@
    "cangjie-s007-steady-state-not-austerity",
    "cangjie-s007-model-humility-test"
   ]
+ },
+ "s008": {
+  "book": "福斯特《控制论的控制论》",
+  "skills": [
+   "cangjie-s008-observer-position-declare",
+   "cangjie-s008-circular-causality-trace",
+   "cangjie-s008-blackbox-humility",
+   "cangjie-s008-eigen-form-detect",
+   "cangjie-s008-choice-ethics-check",
+   "cangjie-s008-second-order-review",
+   "cangjie-s008-nontrivial-machine",
+   "cangjie-s008-meaning-co-constructed"
+  ]
  }
 }

@@ -17,4 +17,5 @@
 | s005 | 侯世达《哥德尔、艾舍尔、巴赫》 | s005-symbol-reduction, s005-isomorphism-first, s005-level-locate, s005-godel-g-sentence, s005-incompleteness-not-mind, s005-strange-loop-audit, s005-self-reference-diagnose, s005-jootsing-stepping-stone, s005-meaning-as-trigger |
 | s006 | 梅多斯《系统之美》 | s006-event-to-pattern, s006-stock-flow-map, s006-loop-and-delay, s006-bounded-rationality-structure, s006-leverage-ladder, s006-archetype-match, s006-resilience-not-efficiency, s006-paradigm-deepest-lever |
 | s007 | 梅多斯等《增长的极限》 | s007-doubling-time-audit, s007-source-sink-audit, s007-delay-overshoot-distance, s007-limits-are-plural, s007-scenario-not-forecast, s007-tech-extends-not-abolishes, s007-steady-state-not-austerity, s007-model-humility-test |
+| s008 | 福斯特《控制论的控制论》 | s008-observer-position-declare, s008-circular-causality-trace, s008-blackbox-humility, s008-eigen-form-detect, s008-choice-ethics-check, s008-second-order-review, s008-nontrivial-machine, s008-meaning-co-constructed |
 |---|---|---|
