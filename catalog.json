@@ -520,5 +520,18 @@
    "cangjie-s040-crack-stops-at-interface",
    "cangjie-s040-safety-by-toughness"
   ]
+ },
+ "s041": {
+  "book": "戈登《强材料的新科学》",
+  "skills": [
+   "cangjie-s041-strength-is-defect-limited",
+   "cangjie-s041-flaw-size-sets-strength",
+   "cangjie-s041-toughness-not-stiffness",
+   "cangjie-s041-fibre-composite-principle",
+   "cangjie-s041-soft-layer-arrests-crack",
+   "cangjie-s041-natural-optimizes-not-perfect",
+   "cangjie-s041-size-effect-strength",
+   "cangjie-s041-design-with-flaws"
+  ]
  }
 }

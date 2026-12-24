@@ -50,4 +50,5 @@
 | s038 | 格兰杰、史蒂文森《电力系统分析》 | s038-one-line-abstraction, s038-per-unit-normalize, s038-load-flow-iteration, s038-n-minus-one, s038-fault-current-worst, s038-stability-two-questions, s038-protection-selectivity, s038-frequency-balance |
 | s039 | 希格利、米什克《机械工程设计》 | s039-enumerate-failure-modes, s039-stress-concentration, s039-fatigue-decides-life, s039-mean-and-alternating, s039-safety-factor-layers, s039-design-is-a-loop, s039-tolerance-and-fit, s039-use-standard-parts |
 | s040 | 戈登《结构：为什么东西不会倒塌》 | s040-load-path-continuity, s040-tension-compression-asymmetry, s040-buckling-is-geometry, s040-triangulation-stability, s040-prestress-controls-tension, s040-scale-limits, s040-crack-stops-at-interface, s040-safety-by-toughness |
+| s041 | 戈登《强材料的新科学》 | s041-strength-is-defect-limited, s041-flaw-size-sets-strength, s041-toughness-not-stiffness, s041-fibre-composite-principle, s041-soft-layer-arrests-crack, s041-natural-optimizes-not-perfect, s041-size-effect-strength, s041-design-with-flaws |
 |---|---|---|
