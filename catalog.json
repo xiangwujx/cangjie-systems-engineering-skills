@@ -194,5 +194,18 @@
    "cangjie-s015-individual-over-system",
    "cangjie-s015-slow-variable-blindspot"
   ]
+ },
+ "s016": {
+  "book": "米歇尔《复杂》",
+  "skills": [
+   "cangjie-s016-select-model-four-conditions",
+   "cangjie-s016-compression-test",
+   "cangjie-s016-undecidable-not-unknowable",
+   "cangjie-s016-cascade-load-audit",
+   "cangjie-s016-entropy-low-not-order",
+   "cangjie-s016-search-deception-check",
+   "cangjie-s016-calibrate-and-retest",
+   "cangjie-s016-seven-rulers"
+  ]
  }
 }
