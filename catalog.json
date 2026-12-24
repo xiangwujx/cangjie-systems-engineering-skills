@@ -299,5 +299,18 @@
    "cangjie-s023-variety-not-computable",
    "cangjie-s023-observer-inside-gap"
   ]
+ },
+ "s024": {
+  "book": "翁文波《预测论基础》",
+  "skills": [
+   "cangjie-s024-prediction-type-triage",
+   "cangjie-s024-search-is-not-discovery",
+   "cangjie-s024-three-level-validation",
+   "cangjie-s024-exante-registration",
+   "cangjie-s024-long-series-not-sample",
+   "cangjie-s024-gradual-vs-abrupt",
+   "cangjie-s024-prediction-boundary",
+   "cangjie-s024-small-sample-honesty"
+  ]
  }
 }

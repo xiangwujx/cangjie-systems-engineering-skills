@@ -33,4 +33,5 @@
 | s021 | 佩奇《模型思维》 | s021-many-models-over-one, s021-all-models-wrong-some-useful, s021-seven-uses-tag, s021-distribution-before-risk, s021-structure-over-intention, s021-explore-exploit-tradeoff, s021-rugged-landscape-jump, s021-diversity-beats-average, s021-model-collector-trap |
 | s022 | 比尔《控制论与管理》 | s022-requisite-variety-mismatch, s022-vsm-recursive-layers, s022-posiwid, s022-exception-only-reporting, s022-band-not-point-stability, s022-designer-not-manipulator, s022-automation-role-shift, s022-brain-analogy-is-heuristic |
 | s023 | 艾什比《控制论导论》 | s023-regulator-must-be-model, s023-constraint-is-information, s023-three-legal-exits, s023-supplement-not-amplify, s023-regulation-paradox, s023-blackbox-response-only, s023-variety-not-computable, s023-observer-inside-gap |
+| s024 | 翁文波《预测论基础》 | s024-prediction-type-triage, s024-search-is-not-discovery, s024-three-level-validation, s024-exante-registration, s024-long-series-not-sample, s024-gradual-vs-abrupt, s024-prediction-boundary, s024-small-sample-honesty |
 |---|---|---|
