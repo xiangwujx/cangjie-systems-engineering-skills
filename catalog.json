@@ -168,5 +168,18 @@
    "cangjie-s013-delay-shape-matters",
    "cangjie-s013-modeling-as-learning-loop"
   ]
+ },
+ "s014": {
+  "book": "金观涛《控制论与科学方法论》",
+  "skills": [
+   "cangjie-s014-boundary-as-operational",
+   "cangjie-s014-blackbox-function-first",
+   "cangjie-s014-feedback-polarity-diagnose",
+   "cangjie-s014-goal-must-be-feedbackable",
+   "cangjie-s014-control-not-coercion",
+   "cangjie-s014-overcontrol-oscillates",
+   "cangjie-s014-entropy-reduction-check",
+   "cangjie-s014-paradigm-shift-window"
+  ]
  }
 }
