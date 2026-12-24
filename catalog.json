@@ -129,5 +129,18 @@
    "cangjie-s010-structure-over-injection",
    "cangjie-s010-model-for-understanding"
   ]
+ },
+ "s011": {
+  "book": "福瑞斯特《工业动力学》",
+  "skills": [
+   "cangjie-s011-bullwhip-self-check",
+   "cangjie-s011-delay-phase-warning",
+   "cangjie-s011-ten-input-simplify",
+   "cangjie-s011-structure-before-parameter",
+   "cangjie-s011-portability-discount",
+   "cangjie-s011-pattern-before-structure",
+   "cangjie-s011-resistance-dual-nature",
+   "cangjie-s011-antidote-not-credential"
+  ]
  }
 }
