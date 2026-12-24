@@ -286,5 +286,18 @@
    "cangjie-s022-automation-role-shift",
    "cangjie-s022-brain-analogy-is-heuristic"
   ]
+ },
+ "s023": {
+  "book": "艾什比《控制论导论》",
+  "skills": [
+   "cangjie-s023-regulator-must-be-model",
+   "cangjie-s023-constraint-is-information",
+   "cangjie-s023-three-legal-exits",
+   "cangjie-s023-supplement-not-amplify",
+   "cangjie-s023-regulation-paradox",
+   "cangjie-s023-blackbox-response-only",
+   "cangjie-s023-variety-not-computable",
+   "cangjie-s023-observer-inside-gap"
+  ]
  }
 }
