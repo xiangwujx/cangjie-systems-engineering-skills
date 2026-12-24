@@ -77,5 +77,18 @@
    "cangjie-s006-resilience-not-efficiency",
    "cangjie-s006-paradigm-deepest-lever"
   ]
+ },
+ "s007": {
+  "book": "梅多斯等《增长的极限》",
+  "skills": [
+   "cangjie-s007-doubling-time-audit",
+   "cangjie-s007-source-sink-audit",
+   "cangjie-s007-delay-overshoot-distance",
+   "cangjie-s007-limits-are-plural",
+   "cangjie-s007-scenario-not-forecast",
+   "cangjie-s007-tech-extends-not-abolishes",
+   "cangjie-s007-steady-state-not-austerity",
+   "cangjie-s007-model-humility-test"
+  ]
  }
 }

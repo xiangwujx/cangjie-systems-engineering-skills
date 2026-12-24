@@ -16,4 +16,5 @@
 | s004 | 阿瑟《技术的本质》 | s004-combination-not-invention, s004-recursive-dissection, s004-phenomenon-basis, s004-domain-grammar, s004-redomaining-alarm, s004-patch-vs-principle, s004-selection-blackbox, s004-tech-power-embedded |
 | s005 | 侯世达《哥德尔、艾舍尔、巴赫》 | s005-symbol-reduction, s005-isomorphism-first, s005-level-locate, s005-godel-g-sentence, s005-incompleteness-not-mind, s005-strange-loop-audit, s005-self-reference-diagnose, s005-jootsing-stepping-stone, s005-meaning-as-trigger |
 | s006 | 梅多斯《系统之美》 | s006-event-to-pattern, s006-stock-flow-map, s006-loop-and-delay, s006-bounded-rationality-structure, s006-leverage-ladder, s006-archetype-match, s006-resilience-not-efficiency, s006-paradigm-deepest-lever |
+| s007 | 梅多斯等《增长的极限》 | s007-doubling-time-audit, s007-source-sink-audit, s007-delay-overshoot-distance, s007-limits-are-plural, s007-scenario-not-forecast, s007-tech-extends-not-abolishes, s007-steady-state-not-austerity, s007-model-humility-test |
 |---|---|---|
