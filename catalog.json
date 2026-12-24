@@ -207,5 +207,17 @@
    "cangjie-s016-calibrate-and-retest",
    "cangjie-s016-seven-rulers"
   ]
+ },
+ "s017": {
+  "book": "维纳《控制论》",
+  "skills": [
+   "cangjie-s017-negative-feedback-four",
+   "cangjie-s017-stability-not-correctness",
+   "cangjie-s017-noise-not-attitude",
+   "cangjie-s017-blackbox-inference-not-unique",
+   "cangjie-s017-adaptation-vs-learning",
+   "cangjie-s017-society-as-channel",
+   "cangjie-s017-purpose-without-mind"
+  ]
  }
 }
