@@ -116,5 +116,18 @@
    "cangjie-s009-symbol-system-limit",
    "cangjie-s009-design-as-independent-body"
   ]
+ },
+ "s010": {
+  "book": "福瑞斯特《城市动力学》",
+  "skills": [
+   "cangjie-s010-stock-flow-ledger",
+   "cangjie-s010-loop-diagnose-three",
+   "cangjie-s010-policy-resistance-preview",
+   "cangjie-s010-policy-experiment-first",
+   "cangjie-s010-stage-matched-policy",
+   "cangjie-s010-long-run-equilibrium",
+   "cangjie-s010-structure-over-injection",
+   "cangjie-s010-model-for-understanding"
+  ]
  }
 }

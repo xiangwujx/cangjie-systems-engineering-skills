@@ -19,4 +19,5 @@
 | s007 | 梅多斯等《增长的极限》 | s007-doubling-time-audit, s007-source-sink-audit, s007-delay-overshoot-distance, s007-limits-are-plural, s007-scenario-not-forecast, s007-tech-extends-not-abolishes, s007-steady-state-not-austerity, s007-model-humility-test |
 | s008 | 福斯特《控制论的控制论》 | s008-observer-position-declare, s008-circular-causality-trace, s008-blackbox-humility, s008-eigen-form-detect, s008-choice-ethics-check, s008-second-order-review, s008-nontrivial-machine, s008-meaning-co-constructed |
 | s009 | 西蒙《人工科学》 | s009-artificial-four-criteria, s009-interface-not-internals, s009-behavior-from-environment, s009-satisfice-aspiration, s009-search-means-ends, s009-hierarchy-near-decomposable, s009-symbol-system-limit, s009-design-as-independent-body |
+| s010 | 福瑞斯特《城市动力学》 | s010-stock-flow-ledger, s010-loop-diagnose-three, s010-policy-resistance-preview, s010-policy-experiment-first, s010-stage-matched-policy, s010-long-run-equilibrium, s010-structure-over-injection, s010-model-for-understanding |
 |---|---|---|
