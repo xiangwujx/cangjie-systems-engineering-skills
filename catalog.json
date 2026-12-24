@@ -50,5 +50,19 @@
    "cangjie-s004-selection-blackbox",
    "cangjie-s004-tech-power-embedded"
   ]
+ },
+ "s005": {
+  "book": "侯世达《哥德尔、艾舍尔、巴赫》",
+  "skills": [
+   "cangjie-s005-symbol-reduction",
+   "cangjie-s005-isomorphism-first",
+   "cangjie-s005-level-locate",
+   "cangjie-s005-godel-g-sentence",
+   "cangjie-s005-incompleteness-not-mind",
+   "cangjie-s005-strange-loop-audit",
+   "cangjie-s005-self-reference-diagnose",
+   "cangjie-s005-jootsing-stepping-stone",
+   "cangjie-s005-meaning-as-trigger"
+  ]
  }
 }
