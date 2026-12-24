@@ -1,1 +1,15 @@
-{}
+{
+ "s001": {
+  "book": "巴拉巴西《链接》",
+  "skills": [
+   "cangjie-s001-degree-distribution-first",
+   "cangjie-s001-random-graph-as-null",
+   "cangjie-s001-growth-plus-preferential",
+   "cangjie-s001-hub-double-edge",
+   "cangjie-s001-spread-threshold-zero",
+   "cangjie-s001-fit-check-compare",
+   "cangjie-s001-cross-domain-same-form",
+   "cangjie-s001-form-not-value"
+  ]
+ }
+}

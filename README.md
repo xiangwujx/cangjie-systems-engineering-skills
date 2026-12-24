@@ -10,4 +10,5 @@
 ## 书目与卡片
 
 | 编号 | 书名 | skills |
+| s001 | 巴拉巴西《链接》 | s001-degree-distribution-first, s001-random-graph-as-null, s001-growth-plus-preferential, s001-hub-double-edge, s001-spread-threshold-zero, s001-fit-check-compare, s001-cross-domain-same-form, s001-form-not-value |
 |---|---|---|
