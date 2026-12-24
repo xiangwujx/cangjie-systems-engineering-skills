@@ -30,4 +30,5 @@
 | s018 | 维纳《人有人的用处》 | s018-return-message-first, s018-antientropy-island-cost, s018-order-not-good, s018-routine-vs-learning-choice, s018-identity-as-pattern, s018-two-industrial-revolutions, s018-secrecy-entropy, s018-who-holds-channel |
 | s019 | 巴克《大自然如何运作》 | s019-soc-four-conditions, s019-slow-drive-fast-relax, s019-powerlaw-audit-nine, s019-powerlaw-not-mechanism-proof, s019-distribution-not-timing, s019-small-cause-large-effect, s019-coupled-fitness-landscape, s019-simplicity-to-criticality |
 | s020 | 钱学森《工程控制论》 | s020-three-layer-locate, s020-isomorphic-transfer-check, s020-frequency-margin-first, s020-delay-shrinks-stability, s020-sample-rate-must-match, s020-bang-bang-fastest, s020-reliability-by-structure, s020-approximation-with-conditions |
+| s021 | 佩奇《模型思维》 | s021-many-models-over-one, s021-all-models-wrong-some-useful, s021-seven-uses-tag, s021-distribution-before-risk, s021-structure-over-intention, s021-explore-exploit-tradeoff, s021-rugged-landscape-jump, s021-diversity-beats-average, s021-model-collector-trap |
 |---|---|---|

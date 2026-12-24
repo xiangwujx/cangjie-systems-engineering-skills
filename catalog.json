@@ -259,5 +259,19 @@
    "cangjie-s020-reliability-by-structure",
    "cangjie-s020-approximation-with-conditions"
   ]
+ },
+ "s021": {
+  "book": "佩奇《模型思维》",
+  "skills": [
+   "cangjie-s021-many-models-over-one",
+   "cangjie-s021-all-models-wrong-some-useful",
+   "cangjie-s021-seven-uses-tag",
+   "cangjie-s021-distribution-before-risk",
+   "cangjie-s021-structure-over-intention",
+   "cangjie-s021-explore-exploit-tradeoff",
+   "cangjie-s021-rugged-landscape-jump",
+   "cangjie-s021-diversity-beats-average",
+   "cangjie-s021-model-collector-trap"
+  ]
  }
 }
