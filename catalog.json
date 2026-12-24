@@ -455,5 +455,18 @@
    "cangjie-s035-ac-magnitude-and-phase",
    "cangjie-s035-check-with-conservation"
   ]
+ },
+ "s036": {
+  "book": "卡利斯特、雷斯威奇《材料科学与工程导论》",
+  "skills": [
+   "cangjie-s036-structure-property-chain",
+   "cangjie-s036-defect-drives-property",
+   "cangjie-s036-phase-map-is-a-roadmap",
+   "cangjie-s036-processing-is-a-variable",
+   "cangjie-s036-diffusion-needs-time-temp",
+   "cangjie-s036-rule-of-mixtures",
+   "cangjie-s036-corrosion-needs-a-circuit",
+   "cangjie-s036-test-the-batch-not-the-spec"
+  ]
  }
 }
