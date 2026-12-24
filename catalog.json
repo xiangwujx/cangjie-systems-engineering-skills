@@ -494,5 +494,18 @@
    "cangjie-s038-protection-selectivity",
    "cangjie-s038-frequency-balance"
   ]
+ },
+ "s039": {
+  "book": "希格利、米什克《机械工程设计》",
+  "skills": [
+   "cangjie-s039-enumerate-failure-modes",
+   "cangjie-s039-stress-concentration",
+   "cangjie-s039-fatigue-decides-life",
+   "cangjie-s039-mean-and-alternating",
+   "cangjie-s039-safety-factor-layers",
+   "cangjie-s039-design-is-a-loop",
+   "cangjie-s039-tolerance-and-fit",
+   "cangjie-s039-use-standard-parts"
+  ]
  }
 }
