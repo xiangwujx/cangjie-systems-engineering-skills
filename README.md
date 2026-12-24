@@ -35,4 +35,5 @@
 | s023 | 艾什比《控制论导论》 | s023-regulator-must-be-model, s023-constraint-is-information, s023-three-legal-exits, s023-supplement-not-amplify, s023-regulation-paradox, s023-blackbox-response-only, s023-variety-not-computable, s023-observer-inside-gap |
 | s024 | 翁文波《预测论基础》 | s024-prediction-type-triage, s024-search-is-not-discovery, s024-three-level-validation, s024-exante-registration, s024-long-series-not-sample, s024-gradual-vs-abrupt, s024-prediction-boundary, s024-small-sample-honesty |
 | s025 | 普利高津《从存在到演化》 | s025-dissipation-source-of-order, s025-entropy-production-vs-flow, s025-far-from-equilibrium, s025-fluctuation-nucleates, s025-bifurcation-window, s025-time-arrow, s025-equilibrium-is-death, s025-order-not-designed-but-selected |
+| s026 | 普利高津《确定性的终结》 | s026-certainty-is-idealization, s026-probability-is-objective, s026-chaos-breaks-reversibility, s026-unpredictability-is-real, s026-irreversibility-is-fundamental, s026-experiment-is-intervention, s026-new-rationality, s026-time-before-existence |
 |---|---|---|
