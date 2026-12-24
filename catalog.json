@@ -181,5 +181,18 @@
    "cangjie-s014-entropy-reduction-check",
    "cangjie-s014-paradigm-shift-window"
   ]
+ },
+ "s015": {
+  "book": "贝塔朗菲《一般系统论》",
+  "skills": [
+   "cangjie-s015-interaction-test",
+   "cangjie-s015-open-system-balance",
+   "cangjie-s015-equifinality-test",
+   "cangjie-s015-isomorphy-discipline",
+   "cangjie-s015-nonadditivity-measure",
+   "cangjie-s015-perspective-not-relativism",
+   "cangjie-s015-individual-over-system",
+   "cangjie-s015-slow-variable-blindspot"
+  ]
  }
 }
