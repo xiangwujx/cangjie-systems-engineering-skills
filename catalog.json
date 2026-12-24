@@ -390,5 +390,18 @@
    "cangjie-s030-worst-case-design",
    "cangjie-s030-measure-before-trust"
   ]
+ },
+ "s031": {
+  "book": "布洛克利《工程学：非常简短的介绍》",
+  "skills": [
+   "cangjie-s031-design-under-constraint",
+   "cangjie-s031-failure-as-teacher",
+   "cangjie-s031-safety-factor-meaning",
+   "cangjie-s031-code-is-experience",
+   "cangjie-s031-tradeoff-triangle",
+   "cangjie-s031-scale-changes-mechanism",
+   "cangjie-s031-design-for-maintenance",
+   "cangjie-s031-public-safety-first"
+  ]
  }
 }
