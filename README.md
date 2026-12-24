@@ -27,4 +27,5 @@
 | s015 | 贝塔朗菲《一般系统论》 | s015-interaction-test, s015-open-system-balance, s015-equifinality-test, s015-isomorphy-discipline, s015-nonadditivity-measure, s015-perspective-not-relativism, s015-individual-over-system, s015-slow-variable-blindspot |
 | s016 | 米歇尔《复杂》 | s016-select-model-four-conditions, s016-compression-test, s016-undecidable-not-unknowable, s016-cascade-load-audit, s016-entropy-low-not-order, s016-search-deception-check, s016-calibrate-and-retest, s016-seven-rulers |
 | s017 | 维纳《控制论》 | s017-negative-feedback-four, s017-stability-not-correctness, s017-noise-not-attitude, s017-blackbox-inference-not-unique, s017-adaptation-vs-learning, s017-society-as-channel, s017-purpose-without-mind, s017-isomorphism-not-identity |
+| s018 | 维纳《人有人的用处》 | s018-return-message-first, s018-antientropy-island-cost, s018-order-not-good, s018-routine-vs-learning-choice, s018-identity-as-pattern, s018-two-industrial-revolutions, s018-secrecy-entropy, s018-who-holds-channel |
 |---|---|---|
