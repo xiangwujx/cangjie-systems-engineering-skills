@@ -39,4 +39,5 @@
 | s027 | 霍兰德《隐秩序》 | s027-seven-basics-cas, s027-building-blocks-recombination, s027-internal-model-beats-anticipation, s027-tagging-solves-boundary, s027-adaptive-not-optimal, s027-diversity-is-reserve, s027-flow-multiplier, s027-hidden-order-findable |
 | s028 | 霍兰德《涌现：从混沌到有序》 | s028-cgp-mechanism, s028-emergence-not-aggregation, s028-edge-of-chaos, s028-level-shift-explain, s028-rules-not-outcomes, s028-build-then-observe, s028-hierarchy-of-mechanisms, s028-model-as-tool-not-truth |
 | s029 | 麦克斯韦《论调节器》 | s029-from-skilled-hand-to-governor, s029-small-perturbation-analysis, s029-gain-delay-oscillation, s029-static-drop-tradeoff, s029-machine-governs-itself, s029-theory-follows-practice, s029-translator-between-communities, s029-governor-analogy-limit |
+| s030 | 塞德拉、史密斯《微电子电路》 | s030-region-decides-model, s030-bias-then-signal, s030-ideal-then-error, s030-negative-feedback-trades, s030-cascade-loading, s030-design-is-inverse, s030-worst-case-design, s030-measure-before-trust |
 |---|---|---|

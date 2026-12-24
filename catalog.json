@@ -377,5 +377,18 @@
    "cangjie-s029-translator-between-communities",
    "cangjie-s029-governor-analogy-limit"
   ]
+ },
+ "s030": {
+  "book": "塞德拉、史密斯《微电子电路》",
+  "skills": [
+   "cangjie-s030-region-decides-model",
+   "cangjie-s030-bias-then-signal",
+   "cangjie-s030-ideal-then-error",
+   "cangjie-s030-negative-feedback-trades",
+   "cangjie-s030-cascade-loading",
+   "cangjie-s030-design-is-inverse",
+   "cangjie-s030-worst-case-design",
+   "cangjie-s030-measure-before-trust"
+  ]
  }
 }
