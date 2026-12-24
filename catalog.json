@@ -481,5 +481,18 @@
    "cangjie-s037-tables-beat-formulas",
    "cangjie-s037-exergy-not-energy"
   ]
+ },
+ "s038": {
+  "book": "格兰杰、史蒂文森《电力系统分析》",
+  "skills": [
+   "cangjie-s038-one-line-abstraction",
+   "cangjie-s038-per-unit-normalize",
+   "cangjie-s038-load-flow-iteration",
+   "cangjie-s038-n-minus-one",
+   "cangjie-s038-fault-current-worst",
+   "cangjie-s038-stability-two-questions",
+   "cangjie-s038-protection-selectivity",
+   "cangjie-s038-frequency-balance"
+  ]
  }
 }
