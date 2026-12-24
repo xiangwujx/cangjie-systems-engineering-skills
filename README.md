@@ -38,4 +38,5 @@
 | s026 | 普利高津《确定性的终结》 | s026-certainty-is-idealization, s026-probability-is-objective, s026-chaos-breaks-reversibility, s026-unpredictability-is-real, s026-irreversibility-is-fundamental, s026-experiment-is-intervention, s026-new-rationality, s026-time-before-existence |
 | s027 | 霍兰德《隐秩序》 | s027-seven-basics-cas, s027-building-blocks-recombination, s027-internal-model-beats-anticipation, s027-tagging-solves-boundary, s027-adaptive-not-optimal, s027-diversity-is-reserve, s027-flow-multiplier, s027-hidden-order-findable |
 | s028 | 霍兰德《涌现：从混沌到有序》 | s028-cgp-mechanism, s028-emergence-not-aggregation, s028-edge-of-chaos, s028-level-shift-explain, s028-rules-not-outcomes, s028-build-then-observe, s028-hierarchy-of-mechanisms, s028-model-as-tool-not-truth |
+| s029 | 麦克斯韦《论调节器》 | s029-from-skilled-hand-to-governor, s029-small-perturbation-analysis, s029-gain-delay-oscillation, s029-static-drop-tradeoff, s029-machine-governs-itself, s029-theory-follows-practice, s029-translator-between-communities, s029-governor-analogy-limit |
 |---|---|---|

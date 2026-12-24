@@ -364,5 +364,18 @@
    "cangjie-s028-hierarchy-of-mechanisms",
    "cangjie-s028-model-as-tool-not-truth"
   ]
+ },
+ "s029": {
+  "book": "麦克斯韦《论调节器》",
+  "skills": [
+   "cangjie-s029-from-skilled-hand-to-governor",
+   "cangjie-s029-small-perturbation-analysis",
+   "cangjie-s029-gain-delay-oscillation",
+   "cangjie-s029-static-drop-tradeoff",
+   "cangjie-s029-machine-governs-itself",
+   "cangjie-s029-theory-follows-practice",
+   "cangjie-s029-translator-between-communities",
+   "cangjie-s029-governor-analogy-limit"
+  ]
  }
 }
