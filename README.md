@@ -28,4 +28,5 @@
 | s016 | 米歇尔《复杂》 | s016-select-model-four-conditions, s016-compression-test, s016-undecidable-not-unknowable, s016-cascade-load-audit, s016-entropy-low-not-order, s016-search-deception-check, s016-calibrate-and-retest, s016-seven-rulers |
 | s017 | 维纳《控制论》 | s017-negative-feedback-four, s017-stability-not-correctness, s017-noise-not-attitude, s017-blackbox-inference-not-unique, s017-adaptation-vs-learning, s017-society-as-channel, s017-purpose-without-mind, s017-isomorphism-not-identity |
 | s018 | 维纳《人有人的用处》 | s018-return-message-first, s018-antientropy-island-cost, s018-order-not-good, s018-routine-vs-learning-choice, s018-identity-as-pattern, s018-two-industrial-revolutions, s018-secrecy-entropy, s018-who-holds-channel |
+| s019 | 巴克《大自然如何运作》 | s019-soc-four-conditions, s019-slow-drive-fast-relax, s019-powerlaw-audit-nine, s019-powerlaw-not-mechanism-proof, s019-distribution-not-timing, s019-small-cause-large-effect, s019-coupled-fitness-landscape, s019-simplicity-to-criticality |
 |---|---|---|

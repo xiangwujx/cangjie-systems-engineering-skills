@@ -233,5 +233,18 @@
    "cangjie-s018-secrecy-entropy",
    "cangjie-s018-who-holds-channel"
   ]
+ },
+ "s019": {
+  "book": "巴克《大自然如何运作》",
+  "skills": [
+   "cangjie-s019-soc-four-conditions",
+   "cangjie-s019-slow-drive-fast-relax",
+   "cangjie-s019-powerlaw-audit-nine",
+   "cangjie-s019-powerlaw-not-mechanism-proof",
+   "cangjie-s019-distribution-not-timing",
+   "cangjie-s019-small-cause-large-effect",
+   "cangjie-s019-coupled-fitness-landscape",
+   "cangjie-s019-simplicity-to-criticality"
+  ]
  }
 }
